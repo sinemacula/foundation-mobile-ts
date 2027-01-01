@@ -1,0 +1,5 @@
+*
+!qlty.toml
+!.gitignore
+!hooks
+!hooks/**

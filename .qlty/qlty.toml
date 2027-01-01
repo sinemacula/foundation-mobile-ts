@@ -1,0 +1,23 @@
+# Reference: https://qlty.sh/d/qlty-toml
+config_version = "0"
+
+exclude_patterns = [
+    "**/node_modules/**",
+    "**/vendor/**",
+]
+
+[[source]]
+name = "default"
+default = true
+
+[[source]]
+name = "sinemacula"
+repository = "https://github.com/sinemacula/coding-standards"
+tag = "v1.33.1"
+
+[[plugin]]
+name = "shellcheck"
+
+[[plugin]]
+name = "shfmt"
+mode = "comment"
